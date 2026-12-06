@@ -1,0 +1,20 @@
+Z-Scale (Version 2) - licence
+(c) 2026 IceStorm. Created by IceStorm, designed by Emuraude.
+
+Z-Scale is FREE TO USE, NOT TO SELL.
+ - You may use it, for yourself or for your work, at no cost.
+ - You may give copies to other people, for free, with this file and the "app" folder included.
+ - You may NOT sell Z-Scale, or charge money for it, alone or inside something else.
+ - The pictures you make with it are yours.
+
+Z-Scale comes as it is, with no warranty. Its makers are not responsible for any damage or loss.
+
+Parts made by others keep their own licences (see the "app\licences" folder):
+ Python 3.12 (PSF), NumPy (BSD), Pillow (MIT-CMU), ONNX Runtime with DirectML (MIT, Microsoft),
+ pywebview (BSD) with Microsoft WebView2 (Microsoft), pythonnet (MIT), cffi (MIT), pycparser (BSD), clr_loader (MIT),
+ bottle (MIT), proxy_tools (BSD), typing_extensions (PSF),
+ the AI models: 4x NMKD Superscale by Nmkd (WTFPL), Real-ESRGAN x4plus by xinntao (BSD-3-Clause),
+ GFPGAN v1.4 by TencentARC (Apache-2.0; it includes NVIDIA StyleGAN2 parts that are for non-commercial use only),
+ RetinaFace via facexlib (MIT).
+
+Because of those non-commercial parts too: Z-Scale is free and may not be sold.
