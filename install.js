@@ -12,7 +12,7 @@ module.exports = {
     method: "shell.run",
     params: {
       path: "app",
-      message: "tar -xf Z-Scale.zip"   // Windows 10+ built-in tar reads zip files
+      message: "%SystemRoot%\\System32\\tar.exe -xf Z-Scale.zip"   // Windows' own tar (bsdtar) reads zip files; the plain "tar" in Pinokio's shell is GNU tar, which cannot
     }
   }, {
     method: "fs.rm",
